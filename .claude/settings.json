@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const c=require\\('crypto'\\);console.log\\(c.randomBytes\\(48\\).toString\\('base64url'\\)\\)\")"
+    ]
+  }
+}
+
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://api.gngn.my",
+    "ANTHROPIC_AUTH_TOKEN": "sk_live_ТВОЙ_КЛЮЧ",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-4-6",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-4-7",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-4-5"
+  }
+}
